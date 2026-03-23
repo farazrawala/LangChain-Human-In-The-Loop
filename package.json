@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "@langchain/core": "^1.1.35",
+    "@langchain/groq": "^1.1.5",
+    "@langchain/langgraph": "^1.2.5",
+    "langchain": "^1.2.36",
+    "marked": "^17.0.5",
+    "marked-terminal": "^7.3.0",
+    "zod": "^4.3.6"
+  },
+  "name": "langchain-interrupts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "agent.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env agent.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farazrawala/LangChain-Interrupts.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/farazrawala/LangChain-Interrupts/issues"
+  },
+  "homepage": "https://github.com/farazrawala/LangChain-Interrupts#readme"
+}
